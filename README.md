@@ -71,3 +71,4 @@ Presets that referenced the removed DWG 2013 exporter are not carried over. Rebu
 Vectorworks and Spotlight are registered trademarks of Nemetschek SE. Nemetschek Vectorworks Spotlight 2026 is a commercial application distributed by Nemetschek and its resellers; download and licensing terms are set by the vendor.
 
 <!-- m:e65e6da0b7 -->
+
